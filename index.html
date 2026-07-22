@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MovieFinder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">🎬 MovieFinder</div>
+  </header>
+
+  <section class="hero">
+    <h1>Find your next movie</h1>
+    <form id="search-form" class="search-form">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search by title, e.g. Inception"
+        autocomplete="off"
+      >
+      <select id="type-filter">
+        <option value="">All types</option>
+        <option value="movie">Movies</option>
+        <option value="series">Series</option>
+      </select>
+      <button type="submit">🔍 Search</button>
+    </form>
+  </section>
+
+  <main>
+    <h2 id="results-heading"></h2>
+    <div id="results" class="results-grid"></div>
+  </main>
+
+  <!-- Detail overlay, hidden until a card is clicked -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal">
+      <button id="modal-close" class="modal-close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
