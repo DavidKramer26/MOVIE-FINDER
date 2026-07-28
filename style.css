@@ -181,3 +181,15 @@ main {
   margin-bottom: 8px;
   line-height: 1.4;
 }
+
+.site-footer {
+  text-align: center;
+  background: #1e1033;
+  color: #e8dffc;
+  padding: 24px 20px;
+  font-size: 0.95rem;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
